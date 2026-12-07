@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it.
+title: "RLprompt: reinforcement learning for system-prompt refinement"
+authors:
+  - family-names: Sánchez Moreno
+    given-names: Javier
+url: https://github.com/Javier-Morenosa/RLprompt
+repository-code: https://github.com/Javier-Morenosa/RLprompt
+license: MIT
+year: 2026
